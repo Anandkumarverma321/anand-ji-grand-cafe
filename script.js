@@ -1,0 +1,1 @@
+console.log("Anand Ji Grand Cafe Loaded Successfully");
